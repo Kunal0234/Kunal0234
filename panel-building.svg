@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="232" viewBox="0 0 900 232"><defs><style>text{font-family:'SFMono-Regular',Consolas,'Courier New',monospace}</style></defs><rect width="900" height="232" rx="12" fill="#0d1117" stroke="#21303f"/><g opacity="0"><animate attributeName="opacity" dur="10s" repeatCount="indefinite" values="0;0;1;1;0" keyTimes="0;0.03;0.08;0.93;1"/>
+<rect x="20" y="22" width="860" height="42" rx="8" fill="#0f1822" stroke="#1d2b3a"/>
+<rect x="20" y="22" width="4" height="42" rx="2" fill="#00c176"/>
+<text x="42" y="48" font-size="14" font-weight="700" fill="#e6edf3">GEN AI APPLICATIONS</text>
+<text x="250" y="48" font-size="12.5" fill="#8b949e">LLMs, RAG pipelines &amp; AI agents solving real problems</text>
+<text x="800" y="48" font-size="12" font-weight="700" fill="#00c176">▲ ACTIVE</text></g><g opacity="0"><animate attributeName="opacity" dur="10s" repeatCount="indefinite" values="0;0;1;1;0" keyTimes="0;0.13;0.18;0.93;1"/>
+<rect x="20" y="74" width="860" height="42" rx="8" fill="#0f1822" stroke="#1d2b3a"/>
+<rect x="20" y="74" width="4" height="42" rx="2" fill="#00c176"/>
+<text x="42" y="100" font-size="14" font-weight="700" fill="#e6edf3">PYTHON BACKENDS</text>
+<text x="250" y="100" font-size="12.5" fill="#8b949e">FastAPI services &amp; APIs that power AI products</text>
+<text x="800" y="100" font-size="12" font-weight="700" fill="#00c176">▲ ACTIVE</text></g><g opacity="0"><animate attributeName="opacity" dur="10s" repeatCount="indefinite" values="0;0;1;1;0" keyTimes="0;0.23;0.28;0.93;1"/>
+<rect x="20" y="126" width="860" height="42" rx="8" fill="#0f1822" stroke="#1d2b3a"/>
+<rect x="20" y="126" width="4" height="42" rx="2" fill="#00c176"/>
+<text x="42" y="152" font-size="14" font-weight="700" fill="#e6edf3">AI-POWERED TOOLS</text>
+<text x="250" y="152" font-size="12.5" fill="#8b949e">Streamlit apps, chatbots, content generators &amp; data bots</text>
+<text x="800" y="152" font-size="12" font-weight="700" fill="#00c176">▲ ACTIVE</text></g><g opacity="0"><animate attributeName="opacity" dur="10s" repeatCount="indefinite" values="0;0;1;1;0" keyTimes="0;0.33;0.38;0.93;1"/>
+<rect x="20" y="178" width="860" height="42" rx="8" fill="#0f1822" stroke="#1d2b3a"/>
+<rect x="20" y="178" width="4" height="42" rx="2" fill="#00c176"/>
+<text x="42" y="204" font-size="14" font-weight="700" fill="#e6edf3">OPEN SOURCE</text>
+<text x="250" y="204" font-size="12.5" fill="#8b949e">contributing to AI &amp; Python communities</text>
+<text x="800" y="204" font-size="12" font-weight="700" fill="#00c176">▲ ACTIVE</text></g></svg>
