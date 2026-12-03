@@ -1,21 +1,10 @@
 <div align="center">
 
-<!-- <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00d4ff,100:7c3aed&height=180&section=header" width="100%"/> -->
-
-# ✨ Kunal  ✨
-
-<img src="https://readme-typing-svg.demolab.com/?lines=Gen+AI+%26+Full+Stack+Developer+%F0%9F%9A%80;Building+AI-Powered+Applications+%F0%9F%A4%96;RAG+Systems+%26+LLM+Agents+%E2%9A%A1;Always+Learning%2C+Always+Shipping+%F0%9F%92%BB&font=Fira+Code&center=true&width=600&height=45&color=00D4FF&vCenter=true&size=22&pause=1500"/>
-
-<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="300" alt="coding">
-
-<br/>
-
+<img src="./assets/banner.svg" alt="Kunal Kumar — Gen AI & Full Stack Developer" width="100%"/>
 
 </div>
 
----
-
-## 🎯 About Me
+<img src="./assets/h-about.svg" alt="About Me" width="100%"/>
 
 ```python
 class KunalKumar:
@@ -34,19 +23,22 @@ Kunal = KunalKumar()
 Kunal.say_hi()
 ```
 
----
-
-## 🤖 What I'm Building
+<img src="./assets/h-building.svg" alt="What I'm Building" width="100%"/>
 
 - 🧠 **Gen AI Applications** — LLMs, RAG pipelines, and AI agents solving real problems
 - 🌐 **Full Stack Web Apps** — React/TypeScript frontends + Node/Python backends
 - 🔌 **AI-Powered Tools** — chatbots, content generators, data analysis bots
 - 📚 **Open Source** — contributing to AI & web dev communities
 
----
+<img src="./assets/h-stack.svg" alt="Tech Stack" width="100%"/>
 
-## 💻 Tech Stack
+<div align="center">
+<img src="./assets/skills.svg" alt="Tech stack skills" width="100%"/>
+</div>
 
+<details>
+<summary><b>Show badge version</b></summary>
+<br/>
 <div align="center">
 
 **Gen AI & ML**
@@ -84,37 +76,26 @@ Kunal.say_hi()
 <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
 
 </div>
+</details>
 
----
-
-## 📊 GitHub Stats
+<img src="./assets/h-stats.svg" alt="GitHub Stats" width="100%"/>
 
 <div align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=Kunal0234&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00d4ff&text_color=e0e0ff&icon_color=7c3aed" width="49%"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kunal0234&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00d4ff&text_color=e0e0ff" width="42%"/>
+<img src="https://github-readme-stats.vercel.app/api?username=Kunal0234&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00c176&text_color=e0e0ff&icon_color=00c176" width="49%"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kunal0234&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00c176&text_color=e0e0ff" width="42%"/>
 </div>
 
 <div align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Kunal0234&theme=tokyonight&hide_border=true&background=0D1117&ring=00d4ff&fire=7c3aed&currStreakLabel=00d4ff" width="60%"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Kunal0234&theme=tokyonight&hide_border=true&background=0D1117&ring=00c176&fire=00c176&currStreakLabel=00c176" width="60%"/>
 </div>
 
----
-
-## 💭 Random Dev Wisdom
+<img src="./assets/h-wisdom.svg" alt="Random Dev Wisdom" width="100%"/>
 
 <div align="center">
-
 <img src="https://readme-jokes.vercel.app/api" width="70%"/>
-
-
-
 </div>
 
----
-
-
-
-## 🎓 Currently Leveling Up
+<img src="./assets/h-leveling.svg" alt="Currently Leveling Up" width="100%"/>
 
 - [ ] Advanced LLM architectures & fine-tuning
 - [ ] Production-grade AI systems
@@ -122,25 +103,17 @@ Kunal.say_hi()
 - [ ] Scaled RAG systems
 - [ ] AI agents & tool-use orchestration
 
----
-
-## 📬 Let's Connect
+<img src="./assets/h-connect.svg" alt="Let's Connect" width="100%"/>
 
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Kunal0234)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/kunal-kumar-2326432b0)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kunal-kumar-2326432b0)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kunalkumarjisu@gmail.com)
-
-</div>
-
----
-
-<div align="center">
 
 > **"Code today, disrupt tomorrow — every problem has an AI solution waiting to be discovered."**
 > — Kunal Kumar
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,100:00d4ff&height=100&section=footer"/>
+<img src="./assets/footer.svg" alt="Footer ticker" width="100%"/>
 
 </div>
